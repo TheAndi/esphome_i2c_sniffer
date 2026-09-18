@@ -1,0 +1,15 @@
+name: esphome_i2c_sniffer
+description: >
+  I²C sniffer component for ESPHome. Captures bus activity and publishes
+  messages, last address, frame length, and last byte value.
+version: 3.0.0
+requirements: []
+files:
+  - __init__.py
+  - esphome_i2c_sniffer.h
+  - esphome_i2c_sniffer.cpp
+dependencies: [sensor, text_sensor]
+codeowners:
+  - "https://github.com/TheAndi"
+  - "https://github.com/GernotAlthammer"
+
